@@ -1,0 +1,20 @@
+body {
+    background: var(--color-background);
+    font-family: var(--font-body);
+    color: var(--color-text);
+    overflow-x: hidden;
+}
+
+a:not(class) {
+    color: var(--color-accent);
+    text-decoration: underline;
+    text-decoration-skip-ink: all;
+    text-underline-offset: 0.6ex;
+    transition: 200ms cubic-bezier(0.269, -0.039, 0.011, 1.03);
+    transition-property: text-underline-offset, color;
+
+    &:hover {
+        text-underline-offset: 0.3ex;
+        color: hsl(from var(--color-accent) h s calc(l + 20));
+    }
+}

@@ -1,0 +1,5 @@
+@layer reset, vars, base;
+
+@import "./reset.css" layer(reset);
+@import "./vars.css" layer(vars);
+@import "./base.css" layer(base);

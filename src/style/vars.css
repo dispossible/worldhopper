@@ -1,0 +1,14 @@
+@import url("https://fonts.googleapis.com/css2?family=Jaini+Purva&family=My+Soul&display=swap");
+
+:root {
+    --color-text: white;
+    --color-background: hsl(184, 23%, 8%);
+    --color-accent: hsl(30deg 58% 52%);
+
+    --color-mistborn: hsl(17deg 60% 47%);
+    --color-stormlight: hsl(198deg 58% 52%);
+
+    --font-body: system-ui;
+    --font-cursive: "My Soul", cursive;
+    --font-title: "Jaini Purva", system-ui;
+}
